@@ -19,3 +19,49 @@
 .trending .heading .eyebrow{color:#C47A70}
 @media(max-width:800px){.trend-grid{grid-template-columns:1fr 1fr;gap:25px 17px}.trend-photo{height:260px}}
 @media(max-width:520px){.trend-grid{grid-template-columns:1fr;gap:30px}.trend-photo{height:350px}}
+
+
+/* Jollof collection preview */
+.jollof-page{background:#F5F0E6;color:#25264B;min-height:100vh}
+.jollof-topbar{height:62px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ded8cb;font-size:8px;letter-spacing:1.2px;font-weight:700}
+.jollof-topbar a,.jollof-topbar button,.jollof-footer a{display:flex;align-items:center;gap:9px}
+.jollof-topbar button{border:0;background:none;color:inherit;font:inherit;cursor:pointer}
+.jollof-hero{min-height:620px;display:grid;grid-template-columns:1fr 1fr;background:#25264B;color:#F5F0E6}
+.jollof-hero-image{background:linear-gradient(0deg,rgba(37,38,75,.12),rgba(37,38,75,.12)),url('https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=1400&q=85') center/cover}
+.jollof-hero-copy{padding:95px 12%;align-self:center}
+.jollof-hero-copy .eyebrow{color:#D9AA35}
+.jollof-overline{font-size:8px;letter-spacing:2px;color:#C9BCE2;margin-top:55px}
+.jollof-hero h1{font:400 clamp(55px,6vw,82px)/1.02 'Playfair Display',serif;letter-spacing:-2px;margin:20px 0}
+.jollof-hero h1 em,.jollof-intro h2 em,.jollof-guide-notes h2 em{color:#D9AA35;font-weight:400}
+.jollof-hero-copy>p:not(.eyebrow):not(.jollof-overline){font-size:12px;line-height:1.9;max-width:350px;color:#e5e2f0}
+.jollof-hero-copy>span{display:block;margin-top:30px;font-size:8px;letter-spacing:1.5px;color:#E98778}
+.jollof-intro{padding:100px 15%;max-width:1120px;margin:auto}
+.jollof-intro .eyebrow,.jollof-guide-notes .eyebrow{color:#B58A22}
+.jollof-intro h2,.jollof-guide-notes h2{font:400 clamp(38px,4.5vw,58px)/1.15 'Playfair Display',serif;margin:20px 0}
+.jollof-intro>p:not(.eyebrow){font-size:12px;line-height:2;color:#6e6d7c;max-width:760px}
+.jollof-tip{margin-top:35px;padding:22px 25px;background:#EEE7F5;border-left:3px solid #E98778;display:grid;grid-template-columns:180px 1fr;gap:20px;font-size:11px;line-height:1.8}
+.jollof-tip strong{font-size:8px;letter-spacing:1.2px}
+.jollof-recipes{background:#FFFCF6;padding:25px 9%}
+.jollof-recipe{max-width:1160px;margin:auto;padding:80px 0;border-bottom:1px solid #ded8cb}
+.jollof-recipe-heading{display:flex;justify-content:space-between;gap:20px;font-size:8px;letter-spacing:1.5px;color:#8a8291}
+.jollof-recipe h2{font:400 clamp(36px,4vw,52px) 'Playfair Display',serif;margin:20px 0 8px}
+.jollof-note{font-size:12px;color:#77758A}
+.jollof-recipe-columns{display:grid;grid-template-columns:.8fr 1.2fr;gap:9%;margin-top:42px}
+.jollof-recipe-columns h3{font:400 25px 'Playfair Display',serif;border-bottom:1px solid #ded8cb;padding-bottom:14px}
+.jollof-recipe-columns ul{padding-left:18px}
+.jollof-recipe-columns ul li{font-size:11px;line-height:1.8;padding:5px 0;color:#55546a}
+.jollof-recipe-columns ol{list-style:none;padding:0}
+.jollof-recipe-columns ol li{display:grid;grid-template-columns:28px 1fr;gap:12px;font-size:11px;line-height:1.9;color:#55546a;padding:0 0 18px}
+.jollof-recipe-columns ol li span{color:#C47A70;font-size:9px;font-weight:700}
+.jollof-finish{margin-top:25px;padding:20px 24px;background:#F5F0E6;display:grid;grid-template-columns:100px 1fr;gap:15px}
+.jollof-finish strong{font-size:8px;letter-spacing:1.2px;color:#B58A22}
+.jollof-finish p{font-size:11px;line-height:1.8;color:#666579;margin:0}
+.jollof-guide-notes{padding:100px 12%;background:#EEE7F5}
+.jollof-notes-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:35px 60px;margin-top:45px}
+.jollof-notes-grid strong{font:400 21px 'Playfair Display',serif}
+.jollof-notes-grid p{font-size:11px;line-height:1.9;color:#6e6d7c}
+.jollof-footer{background:#25264B;color:#F5F0E6;padding:28px 7%;display:flex;justify-content:space-between;align-items:center;gap:20px;font-size:8px;letter-spacing:1.2px}
+.jollof-footer a{color:#D9AA35}
+.guide-status{display:flex;align-items:center;gap:7px;font-size:8px;letter-spacing:1px;font-weight:700;color:#25264B}
+@media(max-width:760px){.jollof-topbar{padding:0 5%;font-size:7px}.jollof-topbar>span{display:none}.jollof-hero{grid-template-columns:1fr}.jollof-hero-image{min-height:330px}.jollof-hero-copy{padding:55px 8% 65px}.jollof-overline{margin-top:30px}.jollof-intro{padding:70px 8%}.jollof-tip{grid-template-columns:1fr;gap:8px}.jollof-recipes{padding:10px 7%}.jollof-recipe{padding:55px 0}.jollof-recipe-heading{flex-direction:column}.jollof-recipe-columns{grid-template-columns:1fr;gap:25px}.jollof-finish{grid-template-columns:1fr;gap:8px}.jollof-guide-notes{padding:70px 8%}.jollof-notes-grid{grid-template-columns:1fr;gap:22px}.jollof-footer{flex-direction:column;align-items:flex-start;line-height:1.7}}
+@media print{.jollof-topbar,.jollof-footer{display:none}.jollof-page{background:white}.jollof-hero{min-height:0;break-after:page}.jollof-hero-image{min-height:350px}.jollof-recipe{break-inside:avoid}.jollof-recipe-columns{grid-template-columns:.8fr 1.2fr}.jollof-guide-notes{break-before:page}}
