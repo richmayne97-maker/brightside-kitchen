@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, ArrowDownRight, Instagram, Mail } from "lucide-react";
+import { ArrowRight, Instagram, Mail } from "lucide-react";
 
 const products = [
   { slug: "marry-me-chicken", title: "Marry Me Chicken", subtitle: "The creamy, comforting dinner everyone wants to make again.", category: "THE TREND EDIT", count: "1 SIGNATURE RECIPE", image: "photo-1604908176997-125f25cc6f3d", note: "A complete signature recipe guide." },
@@ -35,8 +35,8 @@ export default function Home() {
     <div className="announcement">A GOOD MEAL BEGINS WITH A LITTLE INSPIRATION <span>✳</span> EXPLORE THE COLLECTION</div>
     <header className="header">
       <Link className="logo" href="/"><b>brightside<span>.</span></b><small>K I T C H E N</small></Link>
-      <nav><a href="#trend-edit">The Trend Edit</a><a href="#west-african">West African</a><a href="#cookbooks">Cookbooks</a><a href="#about">Our philosophy</a></nav>
-      <a className="header-link" href="#cookbooks">EXPLORE COOKBOOKS <ArrowDownRight size={15}/></a>
+      <nav><a href="#cookbooks">Cookbooks</a><a href="#about">Our philosophy</a></nav>
+      <a className="header-link" href="#cookbooks">EXPLORE COOKBOOKS <ArrowRight size={15}/></a>
       <a className="mobile-menu" href="#cookbooks" aria-label="Explore cookbooks">MENU</a>
     </header>
 
@@ -49,13 +49,7 @@ export default function Home() {
 
     <section className="intro" id="about"><p className="eyebrow">MADE FOR THE CURIOUS COOK</p><h2>The best recipes do more than feed us.<br/><em>They bring us together.</em></h2><p>Brightside Kitchen is a growing library of considered, flavour-led digital cookbooks inspired by kitchens around the world. Made to cook from, return to and share.</p></section>
 
-    <section className="section trending" id="trend-edit"><div className="topline"><span>01 / THE TREND EDIT</span><span>SIX INDIVIDUAL DIGITAL GUIDES ↗</span></div><div className="heading"><p className="eyebrow">THE BRIGHTSIDE TREND EDIT</p><h2>On everyone’s recipe radar.</h2><p>Six focused recipe guides, each built around a dish worth learning, making and sharing.</p></div><div className="guide-grid">{products.slice(0,6).map((p,i)=><ProductCard key={p.slug} product={p} index={i}/>)}</div></section>
-
-    <section className="manifesto"><div className="manifesto-photo"><Image src={photo("photo-1547592180-85f173990554")} alt="A freshly prepared meal" fill sizes="50vw" className="cover"/></div><div className="manifesto-copy"><p className="eyebrow">A BRIGHTSIDE WAY OF COOKING</p><h2>Less scrolling.<br/><em>More savouring.</em></h2><p>We believe a recipe should feel like an invitation, not another thing on your to-do list. Every Brightside Kitchen guide is designed to make choosing, preparing and sharing good food feel wonderfully simple.</p><a href="#cookbooks">FIND YOUR NEXT FAVOURITE <ArrowRight size={15}/></a><span className="watermark">B.</span></div></section>
-
-    <section className="section guides african-guides" id="west-african"><div className="topline"><span>02 / THE WEST AFRICAN COLLECTION</span><span>EIGHT RECIPES ✳</span></div><div className="heading"><p className="eyebrow">A CELEBRATION OF WEST AFRICAN RICE</p><h2>One collection. Eight iconic dishes.</h2><p>From party jollof to comforting everyday favourites, explore a delicious cross-section of West African rice cooking.</p></div><div className="guide-grid west-african-grid"><ProductCard product={products[6]} index={7}/></div><p className="footnote">THE COLLECTION INCLUDES GHANAIAN, NIGERIAN, SENEGALESE AND GAMBIAN RECIPES.</p></section>
-
-    <section className="section guides" id="cookbooks"><div className="topline"><span>03 / THE COOKBOOK SHELF</span><span>SEVEN DIGITAL GUIDES ✳</span></div><div className="heading"><p className="eyebrow">THE BRIGHTSIDE KITCHEN LIBRARY</p><h2>Find something delicious.</h2><p>Explore all seven finished digital cookbooks. Each product page gives you a closer look at what is inside.</p></div><div className="guide-grid">{products.map((p,i)=><ProductCard key={p.slug} product={p} index={i}/>)}</div><p className="footnote">DIGITAL COOKBOOK CHECKOUT LINKS WILL BE ADDED AS EACH PAYHIP PRODUCT IS SET UP.</p></section>
+    <section className="section guides" id="cookbooks"><div className="topline"><span>01 / THE COOKBOOK COLLECTION</span><span>SEVEN DIGITAL COOKBOOKS ✳</span></div><div className="heading"><p className="eyebrow">THE BRIGHTSIDE KITCHEN LIBRARY</p><h2>A collection worth coming back to.</h2><p>Seven thoughtfully made digital cookbooks, bringing together comforting favourites, bold flavours and recipes from kitchens around the world.</p></div><div className="guide-grid">{products.map((p,i)=><ProductCard key={p.slug} product={p} index={i}/>)}</div></section>
 
     <section className="newsletter" id="contact"><div className="flower">✳</div><p className="eyebrow">A LITTLE SOMETHING IN YOUR INBOX</p><h2>Good things are<br/><em>on the menu.</em></h2><p>Questions about a cookbook or want to hear about new releases?</p><a className="dark-btn" href="mailto:hello@brightsidekitchen.com?subject=Brightside%20Kitchen%20enquiry">SAY HELLO <Mail size={15}/></a><small>NO SPAM. JUST THE GOOD STUFF.</small></section>
     <footer><div className="footer-top"><Link className="logo" href="/"><b>brightside<span>.</span></b><small>K I T C H E N</small></Link><p>Good food, thoughtfully collected.</p><a href="https://www.instagram.com/" aria-label="Instagram"><Instagram/></a></div><div className="footer-bottom"><span>© {new Date().getFullYear()} BRIGHTSIDE KITCHEN</span><span>A BRIGHTSIDE FOOD BRAND</span><a href="#">BACK TO TOP ↑</a></div></footer>
