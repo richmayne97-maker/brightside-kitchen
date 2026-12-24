@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { ArrowLeft, ArrowRight, Printer } from "lucide-react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
+import PrintButton from "./PrintButton";
 
 const recipes = [
   {
@@ -101,7 +102,7 @@ export default function JollofGuidePage() {
       <div className="jollof-topbar">
         <Link href="/#african-table"><ArrowLeft size={15}/> BACK TO THE AFRICAN TABLE</Link>
         <span>BRIGHTSIDE KITCHEN · THE RECIPE EDIT</span>
-        <button type="button" onClick={() => window.print()}><Printer size={15}/> PRINT</button>
+        <PrintButton />
       </div>
       <section className="jollof-hero">
         <div className="jollof-hero-image" role="img" aria-label="A bowl of richly coloured jollof rice with fresh herbs"/>
