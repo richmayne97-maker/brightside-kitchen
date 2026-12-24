@@ -65,3 +65,39 @@
 .guide-status{display:flex;align-items:center;gap:7px;font-size:8px;letter-spacing:1px;font-weight:700;color:#25264B}
 @media(max-width:760px){.jollof-topbar{padding:0 5%;font-size:7px}.jollof-topbar>span{display:none}.jollof-hero{grid-template-columns:1fr}.jollof-hero-image{min-height:330px}.jollof-hero-copy{padding:55px 8% 65px}.jollof-overline{margin-top:30px}.jollof-intro{padding:70px 8%}.jollof-tip{grid-template-columns:1fr;gap:8px}.jollof-recipes{padding:10px 7%}.jollof-recipe{padding:55px 0}.jollof-recipe-heading{flex-direction:column}.jollof-recipe-columns{grid-template-columns:1fr;gap:25px}.jollof-finish{grid-template-columns:1fr;gap:8px}.jollof-guide-notes{padding:70px 8%}.jollof-notes-grid{grid-template-columns:1fr;gap:22px}.jollof-footer{flex-direction:column;align-items:flex-start;line-height:1.7}}
 @media print{.jollof-topbar,.jollof-footer{display:none}.jollof-page{background:white}.jollof-hero{min-height:0;break-after:page}.jollof-hero-image{min-height:350px}.jollof-recipe{break-inside:avoid}.jollof-recipe-columns{grid-template-columns:.8fr 1.2fr}.jollof-guide-notes{break-before:page}}
+
+
+/* Premium cookbook detail pages */
+.collection-feature-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:1000px;margin:auto}
+.product-photo{display:block}
+.west-african-grid{grid-template-columns:minmax(0,560px);justify-content:center}
+.cookbook-page{background:var(--paper);color:var(--ink);min-height:100vh}
+.cookbook-hero{display:grid;grid-template-columns:1fr 1fr;min-height:650px;background:#25264B;color:#F5F0E6}
+.cookbook-cover{position:relative;min-height:650px;overflow:hidden;background:#33345c}
+.cookbook-cover:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(23,24,52,.72),transparent 62%)}
+.cookbook-cover-label{position:absolute;z-index:1;left:9%;right:9%;bottom:9%;color:white;font-size:9px;letter-spacing:2px;line-height:2}
+.cookbook-cover-label b{display:block;font:400 clamp(34px,4vw,57px)/1.05 'Playfair Display',serif;letter-spacing:-1px;max-width:520px;margin:14px 0}
+.cookbook-cover-label small{font-size:8px;letter-spacing:2px;color:#F0CF78}
+.cookbook-intro{align-self:center;padding:80px 12%}
+.cookbook-intro .eyebrow{color:#D9AA35}
+.cookbook-overline{font-size:8px;letter-spacing:2px;color:#C9BCE2;margin:35px 0 12px}
+.cookbook-intro h1{font:400 clamp(48px,5.3vw,74px)/1.03 'Playfair Display',serif;letter-spacing:-2px;margin:0 0 20px}
+.cookbook-count{font-size:9px;letter-spacing:1.7px;color:#F0CF78;font-weight:700}
+.cookbook-description{font:400 17px/1.7 'Playfair Display',serif;max-width:450px;margin:30px 0 12px}
+.cookbook-story{font-size:11px;line-height:2;color:#dedbea;max-width:420px}
+.cookbook-actions{margin-top:35px;display:flex;flex-direction:column;align-items:flex-start;gap:13px}
+.cookbook-actions .dark-btn{background:#F5F0E6;color:#25264B}
+.cookbook-actions>span{font-size:8px;letter-spacing:1.3px;color:#C9BCE2}
+.cookbook-details{padding:105px 12%;display:grid;grid-template-columns:1fr 1fr;gap:12%;background:#FFFCF6}
+.cookbook-details .eyebrow{color:#B58A22}
+.cookbook-details h2,.cookbook-note h2{font:400 clamp(39px,4.5vw,57px)/1.15 'Playfair Display',serif;margin:20px 0}
+.cookbook-details h2 em,.cookbook-note h2 em{color:#C47A70;font-weight:400}
+.cookbook-details>div>p:last-child{font-size:11px;line-height:2;color:#77758A;max-width:380px}
+.cookbook-includes h3{font-size:9px;letter-spacing:1.6px;border-bottom:1px solid #d8d3c7;padding-bottom:18px}
+.cookbook-includes ul{list-style:none;padding:0;margin:0}
+.cookbook-includes li{display:grid;grid-template-columns:34px 1fr;gap:12px;border-bottom:1px solid #e2ded5;padding:16px 0;font-size:11px;line-height:1.7}
+.cookbook-includes li span{font-size:9px;color:#C47A70;font-weight:700}
+.cookbook-note{text-align:center;padding:95px 20px;background:#EEE7F5}
+.cookbook-note .eyebrow{color:#8e7951}
+.cookbook-note .light-btn{background:#25264B;color:#fff;margin-top:15px}
+@media(max-width:760px){.collection-feature-grid{grid-template-columns:1fr}.cookbook-hero{grid-template-columns:1fr}.cookbook-cover{min-height:440px}.cookbook-intro{padding:60px 8% 75px}.cookbook-intro h1{font-size:53px}.cookbook-details{grid-template-columns:1fr;gap:35px;padding:70px 8%}.cookbook-note{padding:75px 8%}.cookbook-note h2{font-size:45px}}
