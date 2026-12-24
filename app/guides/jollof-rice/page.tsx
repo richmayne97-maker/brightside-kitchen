@@ -94,6 +94,40 @@ const recipes = [
     ],
     finish: "Make it a complete meal with leftover roast chicken, quick sautéed vegetables or a fried egg. Refrigerate leftovers promptly in a shallow container."
   }
+  ,
+  {
+    number: "04",
+    name: "Senegalese Ceebu Jën (Thieboudienne)",
+    note: "Senegal’s celebrated fish-and-rice dish, often discussed alongside the wider jollof tradition. It has its own identity, ingredients and cooking method.",
+    time: "PREP 35 MIN · COOK 60–75 MIN · SERVES 4–6",
+    ingredients: [
+      "3 cups broken rice, or another short- to medium-grain rice",
+      "4 firm white-fish portions, such as grouper or snapper",
+      "1 large bunch parsley",
+      "3 garlic cloves",
+      "1 small hot pepper, to taste",
+      "1 medium onion, roughly chopped",
+      "2 tablespoons neutral oil",
+      "2 tablespoons tomato paste",
+      "2 ripe tomatoes, blended",
+      "1 small cabbage, cut into wedges",
+      "2 carrots, peeled and cut into large pieces",
+      "1 small cassava piece, peeled and cut into chunks (optional)",
+      "1 small eggplant, cut into chunks",
+      "4–5 cups water or light fish stock, as needed",
+      "1 tablespoon tamarind paste or lemon juice, to taste",
+      "Salt and black pepper, to taste"
+    ],
+    method: [
+      "Pound or blend the parsley, garlic, hot pepper, a little onion, salt and black pepper into a coarse herb paste. Make a few small cuts in the fish and carefully fill them with some of the paste. Set aside to marinate while you prepare the sauce.",
+      "Heat the oil in a large heavy pot. Add the remaining onion and cook until softened. Stir in the tomato paste and cook for 2–3 minutes, then add the blended tomatoes and cook until the mixture thickens and the raw tomato smell fades.",
+      "Add water or light fish stock and bring to a gentle simmer. Season carefully. Add the firm vegetables first, followed by the eggplant. Simmer until just tender, lifting each vegetable out as it cooks so it does not become mushy.",
+      "Lower the marinated fish into the broth and poach gently until just cooked. Remove it carefully and keep it warm. Add tamarind or lemon gradually, tasting for a balanced savoury, tangy flavour.",
+      "Rinse the broken rice. If using regular rice, check its cooking time and adjust the liquid accordingly. Add the rice to the seasoned broth and cook gently, stirring only as needed, until tender and the liquid is absorbed. Add small amounts of hot water if required.",
+      "Arrange the rice on a serving platter with the fish and vegetables. Spoon a little broth over the top and serve the remaining sauce alongside."
+    ],
+    finish: "Serve family-style with the fish and vegetables arranged over the rice. This is a distinct Senegalese dish, not simply another tomato jollof variation; ingredients and techniques vary between households."
+  }
 ];
 
 export default function JollofGuidePage() {
