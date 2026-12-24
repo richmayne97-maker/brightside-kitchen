@@ -6,3 +6,16 @@
 .collection:nth-child(3) .tag,.guide:nth-child(3) .tag{border-left-color:var(--lilac)}
 .hero h1 em{color:#F0CF78}
 .newsletter .flower{color:var(--coral)}
+
+
+/* Trending recipe spotlight */
+.trend-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.trend-photo{height:290px;position:relative;overflow:hidden;background:#e3dfd3}
+.trend-photo .cover{transition:transform .7s}
+.trend-card:hover .cover{transform:scale(1.045)}
+.trend-card h3{font:400 25px 'Playfair Display',serif;margin:13px 0 6px}
+.trend-card>p{font-size:10px;line-height:1.9;color:#77758A;margin:0}
+.trending{background:#FFFCF6}
+.trending .heading .eyebrow{color:#C47A70}
+@media(max-width:800px){.trend-grid{grid-template-columns:1fr 1fr;gap:25px 17px}.trend-photo{height:260px}}
+@media(max-width:520px){.trend-grid{grid-template-columns:1fr;gap:30px}.trend-photo{height:350px}}
