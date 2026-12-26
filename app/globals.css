@@ -101,3 +101,5 @@
 .cookbook-note .eyebrow{color:#8e7951}
 .cookbook-note .light-btn{background:#25264B;color:#fff;margin-top:15px}
 @media(max-width:760px){.collection-feature-grid{grid-template-columns:1fr}.cookbook-hero{grid-template-columns:1fr}.cookbook-cover{min-height:440px}.cookbook-intro{padding:60px 8% 75px}.cookbook-intro h1{font-size:53px}.cookbook-details{grid-template-columns:1fr;gap:35px;padding:70px 8%}.cookbook-note{padding:75px 8%}.cookbook-note h2{font-size:45px}}
+
+.cookbook-price{font:400 38px "Playfair Display",serif;color:#F0CF78;margin:18px 0}.cookbook-specs{font-weight:700;color:#25264B;margin-top:22px}.buy strong{font-size:24px;color:var(--green)}.guide .meta span:first-child{letter-spacing:.7px}
