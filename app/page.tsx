@@ -54,6 +54,25 @@ export default function Home() {
       <div className="heading"><p className="eyebrow">THE BRIGHTSIDE KITCHEN LIBRARY</p><h2>Find your next favourite.</h2><p>Explore all ten Brightside Kitchen cookbook collections, each with its own flavour, focus and inspiration.</p></div>
       <div className="guide-grid">{products.map((p,i)=><ProductCard key={p.slug} product={p} index={i}/>)}</div>
     </section>
+    <section className="bundle-section" id="complete-bundle">
+      <div className="bundle-inner">
+        <p className="eyebrow">THE COMPLETE BRIGHTSIDE KITCHEN LIBRARY</p>
+        <p className="bundle-overline">ONE COLLECTION. ALL TEN COOKBOOKS.</p>
+        <h2>Bring the whole<br/><em>table together.</em></h2>
+        <p className="bundle-description">Get every Brightside Kitchen cookbook in one complete digital collection — from chicken and steak to sushi, desserts and our high-protein guide.</p>
+        <div className="bundle-includes">
+          <span>01 · CHICKEN</span><span>02 · STEAK</span><span>03 · PASTA & NOODLES</span><span>04 · DESSERTS</span><span>05 · BREAKFAST & BRUNCH</span><span>06 · FRUIT BLENDS & SHAKES</span><span>07 · PIZZA</span><span>08 · SEAFOOD</span><span>09 · SUSHI & ROLLS</span><span>10 · HIGH-PROTEIN</span>
+        </div>
+        <div className="bundle-price-panel">
+          <div><span className="bundle-label">INDIVIDUAL TOTAL</span><strong className="bundle-was">$122</strong></div>
+          <div className="bundle-divider"></div>
+          <div><span className="bundle-label">BUNDLE PRICE</span><strong className="bundle-now">$89</strong></div>
+          <div className="bundle-saving">SAVE $33 · 27% OFF</div>
+        </div>
+        <a className="bundle-button" href="#cookbooks">EXPLORE ALL TEN COOKBOOKS <ArrowRight size={16}/></a>
+        <p className="bundle-footnote">All ten digital cookbooks · $33 less than buying individually</p>
+      </div>
+    </section>
     <section className="newsletter" id="contact"><div className="flower">✳</div><p className="eyebrow">A LITTLE SOMETHING IN YOUR INBOX</p><h2>Good things are<br/><em>on the menu.</em></h2><p>Questions about a cookbook or want to hear about new releases?</p><a className="dark-btn" href="#cookbooks">EXPLORE THE COOKBOOKS <ArrowRight size={15}/></a><small>NO SPAM. JUST THE GOOD STUFF.</small></section>
     <footer><div className="footer-top"><Link className="logo" href="/"><b>brightside<span>.</span></b><small>K I T C H E N</small></Link><p>Good food, thoughtfully collected.</p><a href="https://www.instagram.com/" aria-label="Instagram"><Instagram/></a></div><div className="footer-bottom"><span>© {new Date().getFullYear()} BRIGHTSIDE KITCHEN</span><span>10 COOKBOOK COLLECTIONS</span><a href="#">BACK TO TOP ↑</a></div></footer>
   </main>;
