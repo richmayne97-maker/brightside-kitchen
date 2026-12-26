@@ -5,13 +5,16 @@ import Link from "next/link";
 import { ArrowRight, Instagram, Mail } from "lucide-react";
 
 const products = [
-  { slug: "marry-me-chicken", title: "Marry Me Chicken", subtitle: "The creamy, comforting dinner everyone wants to make again.", category: "THE TREND EDIT", count: "1 SIGNATURE RECIPE", image: "photo-1604908176997-125f25cc6f3d", note: "A complete signature recipe guide." },
-  { slug: "chilli-crisp-noodles", title: "Chilli Crisp Noodles", subtitle: "A bold, savoury noodle bowl with a satisfying chilli crunch.", category: "THE TREND EDIT", count: "1 SIGNATURE RECIPE", image: "photo-1569718212165-3a8278d5f624", note: "A complete signature recipe guide." },
-  { slug: "overnight-oats", title: "Overnight Oats", subtitle: "A make-ahead breakfast, with six delicious ways to make it your own.", category: "THE TREND EDIT", count: "7 RECIPES & VARIATIONS", image: "photo-1490645935967-10de6ba17061", note: "One foundational recipe plus six flavour variations." },
-  { slug: "hot-honey-chicken", title: "Hot Honey Chicken", subtitle: "Crispy, sweet, spicy and made for a seriously good meal.", category: "THE TREND EDIT", count: "1 SIGNATURE RECIPE", image: "photo-1766589221324-656419e4c844", note: "A complete signature recipe guide." },
-  { slug: "dubai-style-chocolate", title: "Dubai-Style Chocolate", subtitle: "A decadent chocolate creation with pistachio and crisp pastry layers.", category: "THE TREND EDIT", count: "1 SIGNATURE RECIPE", image: "photo-1606313564200-e75d5e30476c", note: "A complete signature recipe guide." },
-  { slug: "japanese-cheesecake", title: "Japanese Cheesecake", subtitle: "A delicate, cloud-soft cheesecake with a beautifully light finish.", category: "THE TREND EDIT", count: "1 SIGNATURE RECIPE", image: "photo-1533134242443-d4fd215305ad", note: "A complete signature recipe guide." },
-  { slug: "west-african-rice-jollof", title: "West African Rice & Jollof Collection", subtitle: "Eight much-loved rice dishes celebrating the flavour and variety of West African cooking.", category: "THE WEST AFRICAN COLLECTION", count: "8 RECIPES", image: "photo-1512058564366-18510be2db19", note: "Eight recipes from Ghana, Nigeria, Senegal and The Gambia." },
+  { slug:"ultimate-chicken-cookbook", title:"The Ultimate Chicken Cookbook", subtitle:"A collection of much-loved chicken favourites, from comforting classics to bold international flavours.", category:"THE BRIGHTSIDE COLLECTION", image:"photo-1604908176997-125f25cc6f3d", note:"A dedicated collection of chicken recipes." },
+  { slug:"ultimate-steak-cookbook", title:"The Ultimate Steak Cookbook", subtitle:"Steak recipes, cooking inspiration and flavourful ideas for making every cut count.", category:"THE BRIGHTSIDE COLLECTION", image:"photo-1546833999-b9f581a1996d", note:"A dedicated collection for steak lovers." },
+  { slug:"ultimate-pasta-noodles-cookbook", title:"The Ultimate Pasta & Noodles Cookbook", subtitle:"Comforting pasta plates and satisfying noodle dishes inspired by kitchens around the world.", category:"THE BRIGHTSIDE COLLECTION", image:"photo-155 pasta", note:"A collection of pasta and noodle favourites." },
+  { slug:"ultimate-desserts-cookbook", title:"The Ultimate Desserts Cookbook", subtitle:"A sweet collection of desserts for everyday treats, celebrations and everything in between.", category:"THE BRIGHTSIDE COLLECTION", image:"photo-1551024506-0 발", note:"A dedicated collection of dessert recipes." },
+  { slug:"ultimate-breakfast-brunch-cookbook", title:"The Ultimate Breakfast & Brunch Cookbook", subtitle:"A delicious start to the day, from relaxed breakfasts to generous brunch favourites.", category:"THE BRIGHTSIDE COLLECTION", image:"photo-1533089860892-a7c6f0a88666", note:"A collection of breakfast and brunch recipes." },
+  { slug:"ultimate-fruit-blends-shakes-cookbook", title:"The Ultimate Fruit Blends & Shakes Cookbook", subtitle:"Refreshing fruit blends, smoothies and shakes for bright, flavourful moments.", category:"THE BRIGHTSIDE COLLECTION", image:"photo- smoothie", note:"A dedicated collection of fruit blends and shakes." },
+  { slug:"ultimate-pizza-cookbook", title:"The Ultimate Pizza Cookbook", subtitle:"From familiar favourites to creative combinations, explore the joy of homemade pizza.", category:"THE BRIGHTSIDE COLLECTION", image:"photo-1579751626657-72bc17010498", note:"A collection of pizza recipes." },
+  { slug:"ultimate-seafood-cookbook", title:"The Ultimate Seafood Cookbook", subtitle:"30 seafood recipes spanning fresh fish favourites, prawns, shellfish and international specialities.", category:"THE BRIGHTSIDE COLLECTION", count:"30 RECIPES", image:"photo-1519708227418-c8fd9a32b7a2", note:"30 recipes across four seafood chapters." },
+  { slug:"ultimate-sushi-rolls-cookbook", title:"The Ultimate Sushi & Rolls Cookbook", subtitle:"30 sushi and roll recipes, from classic Japanese favourites to creative, vegetarian and modern rolls.", category:"THE BRIGHTSIDE COLLECTION", count:"30 RECIPES", image:"photo-1579871494447-9811cf80d66c", note:"30 recipes across four sushi and rolls chapters." },
+  { slug:"ultimate-high-protein-cookbook", title:"The Ultimate High-Protein Cookbook", subtitle:"60 international protein-rich recipes: 30 regular favourites and 30 fully vegan meals.", category:"THE BRIGHTSIDE COLLECTION", count:"60 RECIPES · 30 REGULAR + 30 VEGAN", image:"photo-1547592180-85f173990554", note:"60 recipes for regular and fully vegan cooking." },
 ];
 
 const photo = (id: string) => `https://images.unsplash.com/${id}?auto=format&fit=crop&w=1100&q=85`;
@@ -21,37 +24,37 @@ function ProductCard({ product, index }: { product: typeof products[number]; ind
     <Link className="guide-photo product-photo" href={`/cookbooks/${product.slug}`}>
       <Image src={photo(product.image)} alt={product.title} fill sizes="(max-width:700px) 100vw, 33vw" className="cover" />
       <span className="tag">{product.category}</span>
-      <span className="guide-number">0{index + 1}</span>
+      <span className="guide-number">{String(index + 1).padStart(2,"0")}</span>
     </Link>
-    <div className="meta"><span>{product.count}</span><span>DIGITAL COOKBOOK</span></div>
+    <div className="meta"><span>{product.count ?? "DIGITAL COOKBOOK"}</span><span>BRIGHTSIDE KITCHEN</span></div>
     <h3><Link href={`/cookbooks/${product.slug}`}>{product.title}</Link></h3>
     <p>{product.subtitle}</p>
-    <div className="buy"><strong>Digital guide</strong><Link href={`/cookbooks/${product.slug}`}>VIEW COOKBOOK <ArrowRight size={14}/></Link></div>
+    <div className="buy"><strong>Cookbook</strong><Link href={`/cookbooks/${product.slug}`}>EXPLORE BOOK <ArrowRight size={14}/></Link></div>
   </article>;
 }
 
 export default function Home() {
   return <main>
-    <div className="announcement">A GOOD MEAL BEGINS WITH A LITTLE INSPIRATION <span>✳</span> EXPLORE THE COLLECTION</div>
+    <div className="announcement">A GOOD MEAL BEGINS WITH A LITTLE INSPIRATION <span>✳</span> EXPLORE ALL TEN COOKBOOKS</div>
     <header className="header">
       <Link className="logo" href="/"><b>brightside<span>.</span></b><small>K I T C H E N</small></Link>
       <nav><a href="#cookbooks">Cookbooks</a><a href="#about">Our philosophy</a></nav>
       <a className="header-link" href="#cookbooks">EXPLORE COOKBOOKS <ArrowRight size={15}/></a>
       <a className="mobile-menu" href="#cookbooks" aria-label="Explore cookbooks">MENU</a>
     </header>
-
     <section className="hero">
       <div className="hero-photo"><Image src={photo("photo-1498837167922-ddd27525d352")} alt="A beautifully prepared spread of fresh food" fill priority sizes="100vw" className="cover"/></div>
       <div className="shade"/>
-      <div className="hero-copy"><p className="kicker">— THE JOY OF COOKING, COLLECTED</p><h1>Make room<br/>for <em>something</em><br/>delicious.</h1><p>Thoughtful recipes. Beautifully made digital cookbooks.<br/>A little inspiration for your everyday table.</p><a className="light-btn" href="#cookbooks">EXPLORE THE COOKBOOKS <ArrowRight size={16}/></a></div>
+      <div className="hero-copy"><p className="kicker">— THE JOY OF COOKING, COLLECTED</p><h1>Make room<br/>for <em>something</em><br/>delicious.</h1><p>Ten thoughtfully curated digital cookbooks.<br/>Recipes and inspiration from kitchens around the world.</p><a className="light-btn" href="#cookbooks">EXPLORE THE COLLECTION <ArrowRight size={16}/></a></div>
       <div className="hero-note">GOOD FOOD<br/>GOOD MOOD<br/>GOOD COMPANY</div>
     </section>
-
-    <section className="intro" id="about"><p className="eyebrow">MADE FOR THE CURIOUS COOK</p><h2>The best recipes do more than feed us.<br/><em>They bring us together.</em></h2><p>Brightside Kitchen is a growing library of considered, flavour-led digital cookbooks inspired by kitchens around the world. Made to cook from, return to and share.</p></section>
-
-    <section className="section guides" id="cookbooks"><div className="topline"><span>01 / THE COOKBOOK COLLECTION</span><span>SEVEN DIGITAL COOKBOOKS ✳</span></div><div className="heading"><p className="eyebrow">THE BRIGHTSIDE KITCHEN LIBRARY</p><h2>A collection worth coming back to.</h2><p>Seven thoughtfully made digital cookbooks, bringing together comforting favourites, bold flavours and recipes from kitchens around the world.</p></div><div className="guide-grid">{products.map((p,i)=><ProductCard key={p.slug} product={p} index={i}/>)}</div></section>
-
+    <section className="intro" id="about"><p className="eyebrow">MADE FOR THE CURIOUS COOK</p><h2>The best recipes do more than feed us.<br/><em>They bring us together.</em></h2><p>Brightside Kitchen is a growing library of flavour-led digital cookbooks inspired by kitchens around the world. From everyday favourites to dedicated collections, each guide is made to cook from, return to and share.</p></section>
+    <section className="section guides" id="cookbooks">
+      <div className="topline"><span>01 / THE COOKBOOK COLLECTION</span><span>10 DIGITAL COOKBOOKS ✳</span></div>
+      <div className="heading"><p className="eyebrow">THE BRIGHTSIDE KITCHEN LIBRARY</p><h2>Find your next favourite.</h2><p>Explore all ten Brightside Kitchen cookbook collections, each with its own flavour, focus and inspiration.</p></div>
+      <div className="guide-grid">{products.map((p,i)=><ProductCard key={p.slug} product={p} index={i}/>)}</div>
+    </section>
     <section className="newsletter" id="contact"><div className="flower">✳</div><p className="eyebrow">A LITTLE SOMETHING IN YOUR INBOX</p><h2>Good things are<br/><em>on the menu.</em></h2><p>Questions about a cookbook or want to hear about new releases?</p><a className="dark-btn" href="mailto:hello@brightsidekitchen.com?subject=Brightside%20Kitchen%20enquiry">SAY HELLO <Mail size={15}/></a><small>NO SPAM. JUST THE GOOD STUFF.</small></section>
-    <footer><div className="footer-top"><Link className="logo" href="/"><b>brightside<span>.</span></b><small>K I T C H E N</small></Link><p>Good food, thoughtfully collected.</p><a href="https://www.instagram.com/" aria-label="Instagram"><Instagram/></a></div><div className="footer-bottom"><span>© {new Date().getFullYear()} BRIGHTSIDE KITCHEN</span><span>A BRIGHTSIDE FOOD BRAND</span><a href="#">BACK TO TOP ↑</a></div></footer>
+    <footer><div className="footer-top"><Link className="logo" href="/"><b>brightside<span>.</span></b><small>K I T C H E N</small></Link><p>Good food, thoughtfully collected.</p><a href="https://www.instagram.com/" aria-label="Instagram"><Instagram/></a></div><div className="footer-bottom"><span>© {new Date().getFullYear()} BRIGHTSIDE KITCHEN</span><span>10 COOKBOOK COLLECTIONS</span><a href="#">BACK TO TOP ↑</a></div></footer>
   </main>;
 }
